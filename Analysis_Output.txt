@@ -1,0 +1,31 @@
+ONLINE RETAIL SALES ANALYSIS
+============================
+
+Original Dataset Dimensions:
+[1] 541909      8
+
+Cleaned Dataset Dimensions:
+[1] 401604     10
+
+Statistical Results:
+      Mean Median Mode Variance
+1 12.18327      5    1  62641.6
+  Standard_Deviation  Correlation
+1            250.283 -0.001243467
+
+Top 10 Countries by Revenue:
+# A tibble: 10 × 3
+   Country    Total_Revenue Total_Transactions
+   <chr>              <dbl>              <int>
+ 1 United Ki…      6747156.             356728
+ 2 Netherlan…       284662.               2371
+ 3 EIRE             250002.               7475
+ 4 Germany          221509.               9480
+ 5 France           196626.               8475
+ 6 Australia        137010.               1258
+ 7 Switzerla…        55739.               1877
+ 8 Spain             54756.               2528
+ 9 Belgium           40911.               2069
+10 Sweden            36585.                461
+
+Analysis Completed Successfully!
